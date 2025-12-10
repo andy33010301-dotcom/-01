@@ -1,0 +1,7 @@
+{
+  "name": "Food Radar",
+  "description": "Discover the best food nearby with AI-powered recommendations and real-time Google Maps integration.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
